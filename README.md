@@ -7,17 +7,34 @@
 
 I enjoy building practical software, exploring AI-powered ideas, and turning concepts into working projects.
 
-[GitHub](https://github.com/Vatsal-txt) · [Repositories](https://github.com/Vatsal-txt?tab=repositories)
+[GitHub](https://github.com/Vatsal-txt) · [Repositories](https://github.com/Vatsal-txt?tab=repositories) [linkedin](https://www.linkedin.com/in/vatsal-telang/)
+[Article : Medium](https://medium.com/@vatsaltelangln)
 
 </div>
 
 ---
 
 ## About Me
+Hi, I'm Vatsal Telang, a Computer Science student focused on Artificial Intelligence, Software Development, and building intelligent applications and i am Public Speaker also 
 
-- Building software projects across AI, web apps, and developer tools
-- Exploring ideas that solve real-world problems
-- Learning by shipping projects and iterating on them
+I enjoy designing and developing practical software solutions, exploring AI-driven systems, and transforming complex problem statements into functional applications. My technical interests include AI/ML, backend development, web technologies, workflow automation, and software engineering.
+
+I work on projects involving intelligent automation, application development, and data-driven problem solving, with an emphasis on writing maintainable code, exploring new technologies, and continuously improving my engineering skills.
+
+I also give tech talk and till now gave 2 talk 
+1) At Cloud Native Pune Groups on "AI Agents Are Hungry: The Sustainability Problem Nobody Talks About" in front of 200+ attendees  got an Official Badge from Linux foundation 
+2) at my collage as Developer tool kit conference "AI Security & Trustworthiness in Large Language Models" in front of 200+ students of 2nd and 3rd year and got letter of appreciation.  
+
+
+a. Core Interests: Artificial Intelligence, Machine Learning, Software Engineering, Backend Development
+
+b.Technical Focus: Full-Stack Applications, AI Integration, Automation, API Development
+
+c.Engineering Approach: Problem Solving, System Design, Continuous Learning, Project-Based Development
+
+d.Current Goal: Building scalable, intelligent, and impactful technology solutions
+
+# I believe in learning by building, experimenting with emerging technologies, and contributing to the evolving world of software and AI.
 
 ## Featured Projects
 
